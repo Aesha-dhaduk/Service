@@ -1,0 +1,108 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Plumbing Pros",
+      "tagline": "24/7 Emergency Plumbing Services",
+      "category": "Home Services",
+      "city": "New York",
+      "description": "Professional plumbing services for residential and commercial properties. We handle everything from leaky faucets to major pipe installations.",
+      "email": "contact@plumbingpros.com",
+      "phone": "+1 (555) 123-4567",
+      "rating": 4.8,
+      "yearsInBusiness": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 2,
+      "name": "Tech Support Plus",
+      "tagline": "Your Personal IT Solution",
+      "category": "Technology",
+      "city": "San Francisco",
+      "description": "Comprehensive IT support for businesses and individuals. We specialize in network setup, cybersecurity, and software troubleshooting.",
+      "email": "support@techplus.com",
+      "phone": "+1 (555) 987-6543",
+      "rating": 4.9,
+      "yearsInBusiness": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 3,
+      "name": "Green Thumb Landscaping",
+      "tagline": "Beautiful Outdoor Spaces",
+      "category": "Gardening",
+      "city": "Austin",
+      "description": "Professional landscaping design and maintenance. We create sustainable and beautiful outdoor environments for homes and businesses.",
+      "email": "info@greenthumb.com",
+      "phone": "+1 (555) 456-7890",
+      "rating": 4.7,
+      "yearsInBusiness": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1589923186741-b7d59d6b2c4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 4,
+      "name": "Fresh Cleaners",
+      "tagline": "Eco-Friendly Dry Cleaning",
+      "category": "Cleaning",
+      "city": "Chicago",
+      "description": "Environmentally friendly dry cleaning and laundry services using green solvents and sustainable practices.",
+      "email": "service@freshcleaners.com",
+      "phone": "+1 (555) 234-5678",
+      "rating": 4.6,
+      "yearsInBusiness": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 5,
+      "name": "Tutor Time",
+      "tagline": "Personalized Learning Solutions",
+      "category": "Education",
+      "city": "Boston",
+      "description": "One-on-one tutoring for all grade levels and subjects. Our certified educators provide personalized learning plans for each student.",
+      "email": "learn@tutortime.com",
+      "phone": "+1 (555) 345-6789",
+      "rating": 4.9,
+      "yearsInBusiness": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 6,
+      "name": "Fit Life Gym",
+      "tagline": "Your Fitness Journey Starts Here",
+      "category": "Fitness",
+      "city": "Miami",
+      "description": "State-of-the-art fitness facility with personal trainers, group classes, and nutritional guidance for all fitness levels.",
+      "email": "membership@fitlife.com",
+      "phone": "+1 (555) 567-8901",
+      "rating": 4.5,
+      "yearsInBusiness": 7,
+      "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 7,
+      "name": "Paws & Claws",
+      "tagline": "Professional Pet Care",
+      "category": "Pet Services",
+      "city": "Seattle",
+      "description": "Comprehensive pet care services including grooming, walking, boarding, and veterinary coordination.",
+      "email": "care@pawsclaws.com",
+      "phone": "+1 (555) 678-9012",
+      "rating": 4.8,
+      "yearsInBusiness": 6,
+      "imageUrl": "https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": 8,
+      "name": "Legal Assist",
+      "tagline": "Affordable Legal Services",
+      "category": "Legal",
+      "city": "Washington DC",
+      "description": "Accessible legal services for individuals and small businesses. We specialize in contract review, business formation, and family law.",
+      "email": "consult@legalassist.com",
+      "phone": "+1 (555) 789-0123",
+      "rating": 4.7,
+      "yearsInBusiness": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1589391886085-8b6b0ac72a1a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+    }
+  ]
+}
